@@ -380,7 +380,7 @@ export default function Hero() {
             <em>Automate it.</em>
           </h1>
           <p className="hero-sub gs">
-            Most companies make operational decisions from a version of their processes no one has ever actually measured.
+            Companies make operational decisions from a version of their processes no one has ever actually measured.
           </p>
           <div className="hero-actions gs">
             <BookingModal className="cta-link">Book a meeting</BookingModal>
