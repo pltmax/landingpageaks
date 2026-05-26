@@ -1,4 +1,5 @@
 import { Newsreader, Space_Grotesk, IBM_Plex_Mono } from 'next/font/google';
+import { Analytics } from "@vercel/analytics/next"
 import './globals.css';
 
 const newsreader = Newsreader({
