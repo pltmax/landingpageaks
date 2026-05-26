@@ -8,13 +8,13 @@ const PEOPLE = [
     id: 'pl',
     name: 'Pierre-Louis Franco',
     role: 'Co-founder, CEO',
-    calUrl: 'https://cal.com/pierre-louis-franco-i3dxp6/intro-call',
+    calUrl: 'https://cal.com/pierre-louis-franco-aksyom/intro-call',
   },
   {
     id: 'idris',
     name: 'Idris',
     role: 'Co-founder, CTO',
-    calUrl: 'https://cal.com/IDRIS_USERNAME/30min',
+    calUrl: 'https://cal.com/idris-houir-alami-aksyom/20-min-call',
   },
 ];
 
