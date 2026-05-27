@@ -1,25 +1,32 @@
-import { Newsreader, Space_Grotesk, IBM_Plex_Mono } from 'next/font/google';
+import { Domine, Work_Sans, Space_Grotesk, Schibsted_Grotesk } from 'next/font/google';
 import { Analytics } from "@vercel/analytics/next"
 import './globals.css';
 
-const newsreader = Newsreader({
+const tinos = Domine({
   subsets: ['latin'],
-  weight: ['300', '400', '600', '700'],
-  style: ['normal', 'italic'],
+  weight: ['400', '700'],
+  style: ['normal'],
   variable: '--font-disp',
   display: 'swap',
 });
 
-const spaceGrotesk = Space_Grotesk({
+const workSans = Work_Sans({
   subsets: ['latin'],
   weight: ['300', '400', '500'],
   variable: '--font-body',
   display: 'swap',
 });
 
-const ibmPlexMono = IBM_Plex_Mono({
+const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
-  weight: ['400'],
+  weight: ['300', '400', '500'],
+  variable: '--font-anim',
+  display: 'swap',
+});
+
+const schibstedGrotesk = Schibsted_Grotesk({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-mono',
   display: 'swap',
 });
@@ -31,7 +38,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${spaceGrotesk.variable} ${ibmPlexMono.variable}`}>
+    <html lang="en" className={`${tinos.variable} ${spaceGrotesk.variable} ${schibstedGrotesk.variable} ${workSans.variable}`}>
       <body>{children}</body>
     </html>
   );

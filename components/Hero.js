@@ -14,8 +14,17 @@ export default function Hero() {
       ScrollTrigger = st.ScrollTrigger;
       gsap.registerPlugin(ScrollTrigger);
 
+      // ── SVG aspect ratio: fill width on mobile, fit on desktop ──
+      function updateSvgAspect() {
+        const svg = document.getElementById('anim-svg');
+        if (svg) svg.setAttribute('preserveAspectRatio', window.innerWidth <= 430 ? 'xMidYMid slice' : 'xMidYMid meet');
+      }
+      updateSvgAspect();
+      window.addEventListener('resize', updateSvgAspect);
+
       // ── sync anim label to hero label ──
       function syncAnimLabelPos() {
+        if (window.innerWidth <= 960) return;
         const heroLabel = document.querySelector('.hero-label');
         const animLabel = document.getElementById('anim-label');
         if (!heroLabel || !animLabel) return;
@@ -391,7 +400,7 @@ export default function Hero() {
         <div className="hero-right">
           <div className="anim-wrap">
             <div id="anim-label"></div>
-            <svg id="anim-svg" viewBox="0 0 520 620" preserveAspectRatio="xMidYMid meet">
+            <svg id="anim-svg" viewBox="0 0 560 620" preserveAspectRatio="xMidYMid meet">
               <g id="g-edges"></g>
               <g id="g-nodes"></g>
               <g id="g-labels"></g>

@@ -26,15 +26,14 @@ export default function CTA() {
     <section id="cta" ref={sectionRef}>
       <div className="cta-left">
         <h2 className="cta-title gs">
-          If your next initiative depends on<br />
-          knowing how operations work,<br />
-          talk to us first.
+          If your next initiative depends on knowing<br />
+          how operations run, talk to us first.
         </h2>
         <p className="cta-sub gs">Start measuring results within a week</p>
       </div>
       <div className="cta-right">
         <BookingModal className="cta-link gs">Request a deployment</BookingModal>
-        <p className="cta-note gs">We respond within 24 hours.<br />No sales process, just one direct conversation.</p>
+        <p className="cta-note gs">We respond within 2 hours.<br />No sales process, just one direct conversation.</p>
       </div>
     </section>
   );
