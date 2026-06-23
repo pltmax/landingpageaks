@@ -22,7 +22,6 @@ export default function Nav() {
     <>
       <nav className="gs-fade" ref={navRef}>
         <a href="#" className="nav-logo">
-          <img src="/favicon.svg" alt="" className="nav-icon" />
           <span className="nav-wordmark">Aksyom</span>
         </a>
         <div className="nav-right">
