@@ -1,10 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <title>Axiom</title>
-  <rect x="0" y="0" width="512" height="512" rx="16" ry="16" fill="#007d55"></rect>
-  <g fill="#F2EFE7">
-    <rect x="211" y="131" width="90" height="40"></rect>
-    <rect x="166" y="201" width="180" height="40"></rect>
-    <rect x="121" y="271" width="270" height="40"></rect>
-    <rect x="76" y="341" width="360" height="40"></rect>
-  </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1080 1080" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-315,-341)">
+        <g transform="matrix(2.014925,0,0,2.014925,-319.701493,-346.089552)">
+            <g transform="matrix(1,0,0,1,94,282)">
+                <rect x="221" y="59" width="536" height="536" style="fill:rgb(0,34,24);"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-451,-264)">
+                <g transform="matrix(0.743243,-0.000191,0.000257,1,631.077236,-99.666312)">
+                    <rect x="714" y="962" width="74" height="9" style="fill:rgb(0,125,85);stroke:rgb(0,143,97);stroke-width:1.76px;"/>
+                </g>
+                <g transform="matrix(0.743243,-0.000191,0.000257,1,319.964711,-99.666312)">
+                    <rect x="714" y="962" width="74" height="9" style="fill:rgb(0,125,85);stroke:rgb(0,143,97);stroke-width:1.76px;"/>
+                </g>
+                <g transform="matrix(-0.000627,0.743243,-1,-0.000844,1996.447587,147.136513)">
+                    <rect x="714" y="962" width="74" height="9" style="fill:rgb(0,125,85);stroke:rgb(0,143,97);stroke-width:1.76px;"/>
+                </g>
+                <g transform="matrix(-0.000627,0.743243,-1,-0.000844,2003.447587,484.136513)">
+                    <rect x="714" y="962" width="74" height="9" style="fill:rgb(0,125,85);stroke:rgb(0,143,97);stroke-width:1.76px;"/>
+                </g>
+                <g transform="matrix(-1,-0,0,-1,1744.3,1533)">
+                    <g transform="matrix(270.833333,0,0,270.833333,807.916667,758)">
+                    </g>
+                    <text x="614px" y="758px" style="font-family:'Domine-Regular', 'Domine', serif;font-size:270.833px;fill:rgb(0,125,85);stroke:rgb(0,143,97);stroke-width:0.5px;stroke-linecap:butt;stroke-miterlimit:2;">V</text>
+                </g>
+            </g>
+        </g>
+    </g>
 </svg>
